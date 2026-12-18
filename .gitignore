@@ -1,0 +1,5 @@
+# raw and regenerated data (large; rebuild with step1)
+DSE_Data.csv
+dse_clean.csv.gz
+__pycache__/
+*.pyc
