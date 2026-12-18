@@ -13,7 +13,7 @@ from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image, PageBreak, KeepTogether)
 
 HERE = os.path.dirname(os.path.abspath(__file__)); P = lambda f: os.path.join(HERE, f)
-AUTHOR = 'Syed Kayes Mahmud'          # <- edit
+AUTHOR = 'Syed Kayes Mahmud'
 BLUE, GREEN, RED, GREY = '#2a6f97', '#6a994e', '#c1121f', '#8d99ae'
 OPEN, LOCK = 'Open day-1 (free trading)', 'Locked day-1 (fixed price)'
 plt.rcParams.update({'font.size': 8, 'axes.titlesize': 9, 'axes.spines.top': False, 'axes.spines.right': False})
