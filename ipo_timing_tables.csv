@@ -1,0 +1,14 @@
+group,n,median_day1_ret,median_excess_90d,median_excess_180d,median_excess_90d_after5,median_excess_180d_after5,pct_beat_mkt_180d_after5,table,tercile,driver
+Cold market,38,-0.031,-0.119,-0.219,-0.096,-0.187,0.316,market_condition,,
+Hot market (6m return above median),37,0.108,-0.106,-0.161,-0.131,-0.203,0.243,market_condition,,
+Busy IPO window,31,0.019,-0.085,-0.191,-0.156,-0.136,0.355,market_condition,,
+Quiet IPO window,44,0.021,-0.12,-0.164,-0.114,-0.206,0.227,market_condition,,
+,25,,,,-0.131,-0.089,,terciles,Low,Day-1 return
+,25,,,,-0.11,-0.21,,terciles,Mid,Day-1 return
+,25,,,,-0.103,-0.251,,terciles,High,Day-1 return
+,25,,,,0.042,0.097,,terciles,Low,Day-1 turnover (value)
+,25,,,,-0.12,-0.211,,terciles,Mid,Day-1 turnover (value)
+,25,,,,-0.196,-0.29,,terciles,High,Day-1 turnover (value)
+,26,,,,-0.135,-0.112,,terciles,Low,Offer-price proxy
+,24,,,,-0.064,-0.187,,terciles,Mid,Offer-price proxy
+,25,,,,-0.12,-0.258,,terciles,High,Offer-price proxy
